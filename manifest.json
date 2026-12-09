@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0",
+  "slug": "tiktok-shop-creator-tax-pis-cofins-shield",
+  "name": "TikTok Shop Creator Tax & PIS/COFINS Shield",
+  "platform": "tiktok",
+  "niche": "TikTok Shop & TikTok for Business • Creator Fiscal Compliance & Net Income Protection",
+  "pitch_summary": "Instantly calculate your true net take-home after Brazilian federal taxes (PIS/COFINS/IRRF) on TikTok Shop commissions, preventing up to 30% unexpected profit leakage and ensuring 100% fiscal compliance in 10 seconds.",
+  "price_display": "R$ 79,90/mês",
+  "actions": [
+    "calculate_brazilian_creator_tax_liability",
+    "simulate_net_commission_after_deductions",
+    "generate_fiscal_compliance_badge"
+  ],
+  "sample_payload": {
+    "monthly_gross_commission_brl": 15000.0,
+    "creator_regime": "Simples Nacional",
+    "product_category_ncm": "8517.13.00",
+    "has_issuance_invoice": true,
+    "platform_fee_pct": 5.0,
+    "shipping_subsidy_received_brl": 200.0
+  },
+  "scopes": [],
+  "payment_url": "https://buy.stripe.com/7sY6oJ8g94pY4y08ob9N52n",
+  "value_hook": "Descubra seu Lucro Real Líquido em 10s: Simule os Impostos (PIS/COFINS/IRRF) sobre suas comissões do TikTok Shop sem login.",
+  "aha_metric_label": "Lucro Líquido Real (Após Impostos BR)",
+  "free_tier_limit": "2 simulações fiscais gratuitas/dia",
+  "paywall_trigger": "User clicks 'Gerar Relatório Fiscal PDF' or attempts to simulate a 3rd time in 24h",
+  "pricing_anchor_roi": "R$ 79,90/mês vs. R$ 4,500+ potential tax penalty/adjustment avoided per quarter. ROI: 56x protection.",
+  "faq_items": [
+    {
+      "question": "Como calcular impostos sobre comissões do TikTok Shop no Brasil?",
+      "answer": "Nossa ferramenta aplica as alíquotas corretas de PIS, COFINS e IRRF baseadas no seu regime tributário (Simples, Presumido ou Real) e na NCM do produto, mostrando o valor exato que você recebe no bolso."
+    },
+    {
+      "question": "Preciso conectar minha conta do TikTok para usar?",
+      "answer": "Não. A simulação inicial é 100% gratuita e não requer login. Você insere seus números manuais para ver o resultado instantâneo. A conexão via API é opcional apenas para automação mensal."
+    },
+    {
+      "question": "O que acontece se eu não declarar corretamente minhas vendas no TikTok Shop?",
+      "answer": "Você pode sofrer multas da Receita Federal e retenções de saldo. Nosso 'Shield' alerta sobre riscos de não conformidade e sugere a estrutura tributária mais eficiente para maximizar seu lucro líquido."
+    }
+  ],
+  "seo_keywords": [
+    "calcular impostos tiktok shop brasil",
+    "quanto pagar de imposto comissões tiktok",
+    "pis cofins comissões afiliado tiktok",
+    "lucro liquido tiktok shop criador",
+    "simulador fiscal tiktok shop simples nacional"
+  ],
+  "whatsapp_share_text": "🚨 Cuidado com o lucro 'fantasma' no TikTok Shop! Eu descobri que perco R$ 1.200/mês com impostos que não sabia. Teste seu número real em 10s (grátis): [LINK] #TikTokShopBrasil #ImpostosCriadores",
+  "critic_score": 84,
+  "critic_axes": {
+    "urgent_pain_willingness_to_pay": 18,
+    "instant_aha_no_friction": 18,
+    "organic_seo_whatsapp_viral": 16,
+    "daily_weekly_retention": 12,
+    "low_marketplace_gatekeeping": 20
+  }
+}
